@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+campus_market.db
+pricing_model.joblib
+model_metrics.json
+roles_data.json
+*.docx
+*.zip
+*.egg-info/
+dist/
+build/
+.env

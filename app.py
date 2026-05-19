@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import base64
+from pathlib import Path
 from typing import Any
 
 import pandas as pd
@@ -24,10 +26,31 @@ from utils import (
     verify_password,
 )
 
-st.set_page_config(page_title="校园二手图书智能交易系统", page_icon="📚", layout="wide")
+st.set_page_config(page_title="中科院二手市场", page_icon="🏫", layout="wide")
+
+BACKGROUND_IMAGE_PATH = Path(__file__).with_name("background.jpg")
+
+
+def background_css() -> str:
+    if not BACKGROUND_IMAGE_PATH.exists():
+        return ""
+    encoded = base64.b64encode(BACKGROUND_IMAGE_PATH.read_bytes()).decode("utf-8")
+    return f"""
+            background-image:
+                linear-gradient(rgba(248, 250, 252, 0.72), rgba(248, 250, 252, 0.72)),
+                url('data:image/jpeg;base64,{encoded}');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+    """
 
 
 def inject_theme() -> None:
+    app_background = background_css() or """
+            background:
+                radial-gradient(circle at top left, rgba(37, 99, 235, 0.12), transparent 34rem),
+                linear-gradient(135deg, #f8fafc 0%, #eef2ff 45%, #f8fafc 100%);
+    """
     st.markdown(
         """
         <style>
@@ -41,9 +64,7 @@ def inject_theme() -> None:
         }
 
         .stApp {
-            background:
-                radial-gradient(circle at top left, rgba(37, 99, 235, 0.12), transparent 34rem),
-                linear-gradient(135deg, #f8fafc 0%, #eef2ff 45%, #f8fafc 100%);
+            __APP_BACKGROUND__
             color: var(--text);
         }
 
@@ -150,7 +171,7 @@ def inject_theme() -> None:
             font-size: 0.85rem;
         }
         </style>
-        """,
+        """.replace("__APP_BACKGROUND__", app_background),
         unsafe_allow_html=True,
     )
 
@@ -191,8 +212,8 @@ def current_user() -> dict[str, Any] | None:
 
 
 def login_page() -> None:
-    hero("📚 校园二手图书智能交易系统",
-         "基于真实图书数据的智能定价、精准匹配、校内安全交易。")
+    hero("🏫 中科院二手市场",
+         "面向中科院校园场景的智能定价、精准匹配、安全二手交易。")
     tab_login, tab_register = st.tabs(["登录", "注册"])
 
     with tab_login:
@@ -245,7 +266,7 @@ def login_page() -> None:
 
 
 def sidebar(user: dict[str, Any], metrics: dict[str, Any]) -> str:
-    st.sidebar.title("📚 校园图书市场")
+    st.sidebar.title("🏫 中科院二手市场")
     st.sidebar.write(f"当前用户：{user['nickname']}")
     st.sidebar.caption(f"学号：{user['student_id']}")
     if user.get("age"):
@@ -271,7 +292,7 @@ def sidebar(user: dict[str, Any], metrics: dict[str, Any]) -> str:
 
 
 def dashboard_page() -> None:
-    hero("📊 实况看板", "实时掌握校园图书市场动态、交易热度与智能定价模型表现。")
+    hero("📊 实况看板", "实时掌握中科院二手市场动态、交易热度与智能定价模型表现。")
     col_refresh, _ = st.columns([1, 5])
     with col_refresh:
         if st.button("手动刷新"):
@@ -286,7 +307,7 @@ def dashboard_page() -> None:
     cols[0].metric("在售物品", stats["active_items"])
     cols[1].metric("总用户数", stats["total_users"])
     cols[2].metric("总评分", stats.get("total_ratings", 0))
-    cols[3].metric("图书总数", stats.get("total_books", 0))
+    cols[3].metric("物品总数", stats.get("total_books", 0))
     cols[4].metric("本月成交", stats["month_transactions"])
 
     trend = pd.DataFrame(database.get_publish_trend())
@@ -454,7 +475,7 @@ def render_item_card(item: dict[str, Any], user: dict[str, Any] | None = None,
 
 
 def browse_items_page(user: dict[str, Any]) -> None:
-    hero("🛍️ 浏览在售物品", "按关键词、ISBN、作者、类别快速筛选，发现合适的校内二手好书。")
+    hero("🛍️ 浏览在售物品", "按关键词、类别和校区快速筛选，发现合适的中科院二手物品。")
     with st.form("search_form"):
         cols = st.columns(5)
         keyword = cols[0].text_input("搜索关键词（书名/作者/ISBN）")
@@ -696,7 +717,7 @@ def messages_page(user: dict[str, Any]) -> None:
 
 
 def ratings_page(user: dict[str, Any]) -> None:
-    hero("⭐ 评分记录", "查看和管理你的图书评分。")
+    hero("⭐ 评分记录", "查看和管理你的物品评分。")
     rating_count = database.get_user_rating_count(user["id"])
     st.write(f"你共有 **{rating_count}** 条评分记录")
 

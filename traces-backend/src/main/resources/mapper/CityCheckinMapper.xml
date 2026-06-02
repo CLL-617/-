@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.traces.mapper.CityCheckinMapper">
+
+    <insert id="insert" useGeneratedKeys="true" keyProperty="checkinId">
+        INSERT INTO t_city_checkin (user_id, city_name, province, checkin_date, notes, rating)
+        VALUES (#{userId}, #{cityName}, #{province}, #{checkinDate}, #{notes}, #{rating})
+    </insert>
+
+    <select id="findByUserId" resultType="CityCheckin">
+        SELECT * FROM t_city_checkin WHERE user_id = #{userId} ORDER BY checkin_date DESC
+    </select>
+
+    <select id="findMapData" resultType="map">
+        SELECT province, COUNT(*) as checkin_count
+        FROM t_city_checkin
+        WHERE user_id = #{userId}
+        GROUP BY province
+    </select>
+
+    <select id="findById" resultType="CityCheckin">
+        SELECT * FROM t_city_checkin WHERE checkin_id = #{checkinId}
+    </select>
+
+    <delete id="deleteById">
+        DELETE FROM t_city_checkin WHERE checkin_id = #{checkinId}
+    </delete>
+</mapper>

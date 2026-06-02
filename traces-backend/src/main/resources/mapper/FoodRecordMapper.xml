@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.traces.mapper.FoodRecordMapper">
+
+    <insert id="insert" useGeneratedKeys="true" keyProperty="foodId">
+        INSERT INTO t_food_record (user_id, checkin_id, food_name, restaurant, city, rating, photo_ids, notes, record_date)
+        VALUES (#{userId}, #{checkinId}, #{foodName}, #{restaurant}, #{city}, #{rating}, #{photoIds}, #{notes}, #{recordDate})
+    </insert>
+
+    <select id="findByUserId" resultType="FoodRecord">
+        SELECT * FROM t_food_record WHERE user_id = #{userId} ORDER BY record_date DESC LIMIT #{offset}, #{limit}
+    </select>
+
+    <select id="findByCheckinId" resultType="FoodRecord">
+        SELECT * FROM t_food_record WHERE checkin_id = #{checkinId}
+    </select>
+
+    <select id="findById" resultType="FoodRecord">
+        SELECT * FROM t_food_record WHERE food_id = #{foodId}
+    </select>
+
+    <delete id="deleteById">
+        DELETE FROM t_food_record WHERE food_id = #{foodId}
+    </delete>
+</mapper>

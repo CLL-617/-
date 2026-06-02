@@ -3,17 +3,38 @@
 <mapper namespace="com.traces.mapper.PhotoMapper">
 
     <insert id="insert" useGeneratedKeys="true" keyProperty="photoId">
-        INSERT INTO t_photo (record_id, photo_url, sort_order)
-        VALUES (#{recordId}, #{photoUrl}, #{sortOrder})
+        INSERT INTO t_photo (user_id, record_id, file_path, original_name, file_size, city, tags)
+        VALUES (#{userId}, #{recordId}, #{filePath}, #{originalName}, #{fileSize}, #{city}, #{tags})
     </insert>
 
     <select id="findByRecordId" resultType="Photo">
         SELECT * FROM t_photo
         WHERE record_id = #{recordId}
-        ORDER BY sort_order ASC
+        ORDER BY create_time DESC
     </select>
 
     <delete id="deleteByRecordId">
         DELETE FROM t_photo WHERE record_id = #{recordId}
     </delete>
+
+    <select id="findByUserId" resultType="Photo">
+        SELECT * FROM t_photo
+        WHERE user_id = #{userId}
+        ORDER BY create_time DESC
+        LIMIT #{offset}, #{pageSize}
+    </select>
+
+    <select id="findById" resultType="Photo">
+        SELECT * FROM t_photo
+        WHERE photo_id = #{photoId}
+    </select>
+
+    <delete id="deleteById">
+        DELETE FROM t_photo WHERE photo_id = #{photoId}
+    </delete>
+
+    <select id="countByUserId" resultType="int">
+        SELECT COUNT(*) FROM t_photo
+        WHERE user_id = #{userId}
+    </select>
 </mapper>

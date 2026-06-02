@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.traces.mapper.ReminderMapper">
+
+    <insert id="insert" useGeneratedKeys="true" keyProperty="reminderId">
+        INSERT INTO t_reminder (user_id, title, reminder_type, reminder_date, is_recurring, description)
+        VALUES (#{userId}, #{title}, #{reminderType}, #{reminderDate}, #{isRecurring}, #{description})
+    </insert>
+
+    <select id="findByUserId" resultType="Reminder">
+        SELECT * FROM t_reminder WHERE user_id = #{userId} ORDER BY reminder_date
+    </select>
+
+    <select id="findUpcoming" resultType="Reminder">
+        SELECT *,
+            DATEDIFF(
+                CASE
+                    WHEN is_recurring = 1 AND reminder_date < CURDATE()
+                    THEN DATE_ADD(reminder_date, INTERVAL YEAR(CURDATE()) - YEAR(reminder_date) YEAR)
+                    ELSE reminder_date
+                END,
+                CURDATE()
+            ) AS days_until
+        FROM t_reminder
+        WHERE user_id = #{userId}
+        HAVING days_until >= 0 AND days_until <= #{days}
+        ORDER BY days_until
+    </select>
+
+    <select id="findById" resultType="Reminder">
+        SELECT * FROM t_reminder WHERE reminder_id = #{reminderId}
+    </select>
+
+    <update id="update">
+        UPDATE t_reminder
+        <set>
+            <if test="title != null">title = #{title},</if>
+            <if test="reminderType != null">reminder_type = #{reminderType},</if>
+            <if test="reminderDate != null">reminder_date = #{reminderDate},</if>
+            <if test="isRecurring != null">is_recurring = #{isRecurring},</if>
+            <if test="description != null">description = #{description},</if>
+        </set>
+        WHERE reminder_id = #{reminderId}
+    </update>
+
+    <delete id="deleteById">
+        DELETE FROM t_reminder WHERE reminder_id = #{reminderId}
+    </delete>
+</mapper>

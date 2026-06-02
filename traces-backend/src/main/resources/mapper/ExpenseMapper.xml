@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.traces.mapper.ExpenseMapper">
+
+    <insert id="insert" useGeneratedKeys="true" keyProperty="expenseId">
+        INSERT INTO t_expense (user_id, amount, category, description, expense_date)
+        VALUES (#{userId}, #{amount}, #{category}, #{description}, #{expenseDate})
+    </insert>
+
+    <select id="findByUserId" resultType="Expense">
+        SELECT * FROM t_expense WHERE user_id = #{userId} ORDER BY expense_date DESC LIMIT #{offset}, #{limit}
+    </select>
+
+    <select id="findById" resultType="Expense">
+        SELECT * FROM t_expense WHERE expense_id = #{expenseId}
+    </select>
+
+    <delete id="deleteById">
+        DELETE FROM t_expense WHERE expense_id = #{expenseId}
+    </delete>
+
+    <select id="countByUserId" resultType="int">
+        SELECT COUNT(*) FROM t_expense WHERE user_id = #{userId}
+    </select>
+
+    <select id="sumByMonth" resultType="java.math.BigDecimal">
+        SELECT COALESCE(SUM(amount), 0) FROM t_expense
+        WHERE user_id = #{userId} AND YEAR(expense_date) = #{year} AND MONTH(expense_date) = #{month}
+    </select>
+
+    <select id="categoryStats" resultType="map">
+        SELECT category, SUM(amount) as total, COUNT(*) as count
+        FROM t_expense
+        WHERE user_id = #{userId} AND YEAR(expense_date) = #{year} AND MONTH(expense_date) = #{month}
+        GROUP BY category
+        ORDER BY total DESC
+    </select>
+</mapper>

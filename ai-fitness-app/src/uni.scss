@@ -1,0 +1,242 @@
+// ========== 透明白色色板（CSS 变量支持主题切换） ==========
+$bg-primary: var(--bg, #0A0C14);
+$bg-card: var(--card-bg, rgba(255, 255, 255, 0.06));
+$bg-glass: var(--accent-glass, rgba(255, 255, 255, 0.08));
+$accent: var(--accent, #FFFFFF);
+$accent-secondary: rgba(255, 255, 255, 0.75);
+$accent-dim: var(--accent-dim, rgba(255, 255, 255, 0.1));
+$gradient-accent: var(--gradient-accent, linear-gradient(135deg, rgba(255,255,255,0.95), rgba(255,255,255,0.7)));
+$gradient-card: linear-gradient(145deg, rgba(255,255,255,0.1), rgba(255,255,255,0.03));
+$gradient-warm: linear-gradient(135deg, #FF8A65, #FFAB91);
+$gradient-cool: linear-gradient(135deg, rgba(255,255,255,0.6), rgba(255,255,255,0.3));
+$gradient-chrome: linear-gradient(135deg, rgba(255,255,255,0.5) 0%, rgba(255,255,255,0.95) 25%, rgba(255,255,255,0.7) 50%, rgba(255,255,255,0.9) 75%, rgba(255,255,255,0.5) 100%);
+$gradient-liquid: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 30%, rgba(255,255,255,0.08) 60%, rgba(255,255,255,0.04) 100%);
+$text-primary: var(--text-primary, #FFFFFF);
+$text-secondary: var(--text-secondary, rgba(255, 255, 255, 0.6));
+$text-muted: var(--text-muted, rgba(255, 255, 255, 0.3));
+$danger: var(--danger, #FF7043);
+$success: #FFFFFF;
+
+// ========== 尺寸 ==========
+$page-padding: 32rpx;
+$card-gap: 24rpx;
+$card-padding: 32rpx;
+$border-radius: 24rpx;
+
+// ========== 字体 ==========
+$font-title: 36rpx;
+$font-body: 28rpx;
+$font-caption: 24rpx;
+$font-number: 48rpx;
+
+// ========== 透明白毛玻璃卡片 ==========
+%card-base {
+  background: linear-gradient(145deg, $bg-card, rgba(255,255,255,0.02));
+  backdrop-filter: blur(24px) saturate(1.3);
+  -webkit-backdrop-filter: blur(24px) saturate(1.3);
+  border-radius: $border-radius;
+  padding: $card-padding;
+  border: 1rpx solid var(--card-border, rgba(255, 255, 255, 0.1));
+  box-shadow:
+    0 8rpx 32rpx rgba(0, 0, 0, 0.3),
+    inset 0 1rpx 0 rgba(255, 255, 255, 0.08),
+    inset 0 -1rpx 0 rgba(0, 0, 0, 0.15);
+  position: relative;
+  overflow: hidden;
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 300%;
+    height: 1rpx;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    animation: metalSweep 4s ease-in-out infinite;
+  }
+}
+
+// ========== 透明白渐变卡片 ==========
+%card-gradient {
+  background: $gradient-liquid;
+  backdrop-filter: blur(28px) saturate(1.4);
+  -webkit-backdrop-filter: blur(28px) saturate(1.4);
+  border-radius: $border-radius;
+  padding: $card-padding;
+  border: 1rpx solid var(--card-border, rgba(255, 255, 255, 0.12));
+  box-shadow:
+    0 16rpx 48rpx rgba(0, 0, 0, 0.4),
+    inset 0 1rpx 0 rgba(255, 255, 255, 0.1),
+    inset 0 -1rpx 0 rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 300%;
+    height: 2rpx;
+    background: linear-gradient(90deg, transparent 20%, rgba(255, 255, 255, 0.3) 50%, transparent 80%);
+    animation: metalSweep 5s ease-in-out infinite;
+  }
+  &::after {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(ellipse at 30% 20%, rgba(255,255,255,0.03) 0%, transparent 50%);
+    pointer-events: none;
+  }
+}
+
+// ========== 透明白发光卡片 ==========
+%card-glow {
+  background: linear-gradient(145deg, $bg-card, rgba(255,255,255,0.03));
+  backdrop-filter: blur(28px) saturate(1.5);
+  -webkit-backdrop-filter: blur(28px) saturate(1.5);
+  border-radius: $border-radius;
+  padding: $card-padding;
+  border: 1rpx solid var(--card-border, rgba(255, 255, 255, 0.15));
+  box-shadow:
+    0 0 24rpx rgba(255, 255, 255, 0.04),
+    0 12rpx 40rpx rgba(0, 0, 0, 0.4),
+    inset 0 1rpx 0 rgba(255, 255, 255, 0.12),
+    inset 0 -1rpx 0 rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 300%;
+    height: 2rpx;
+    background: linear-gradient(90deg, transparent 10%, rgba(255, 255, 255, 0.35) 50%, transparent 90%);
+    animation: metalSweep 3.5s ease-in-out infinite;
+  }
+}
+
+// ========== 页面容器 ==========
+%page-container {
+  padding: $page-padding;
+  min-height: 100vh;
+  box-sizing: border-box;
+  background-color: $bg-primary;
+  background-image:
+    radial-gradient(ellipse at 15% 0%, rgba(255, 255, 255, 0.04) 0%, transparent 45%),
+    radial-gradient(ellipse at 85% 100%, rgba(255, 255, 255, 0.03) 0%, transparent 45%),
+    radial-gradient(ellipse at 50% 50%, rgba(255, 255, 255, 0.02) 0%, transparent 60%);
+}
+
+// ========== 透明白按钮 ==========
+%btn-glow {
+  background: $gradient-accent;
+  border: none;
+  border-radius: 48rpx;
+  color: #0A0C14;
+  font-weight: 700;
+  box-shadow:
+    0 8rpx 32rpx rgba(255, 255, 255, 0.15),
+    inset 0 1rpx 0 rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+  &:active {
+    transform: scale(0.96);
+    box-shadow: 0 4rpx 16rpx rgba(255, 255, 255, 0.25);
+  }
+}
+
+// ========== 透明白数字高亮 ==========
+%number-highlight {
+  font-weight: 800;
+  letter-spacing: -1rpx;
+  background: $gradient-chrome;
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: chromeShift 6s ease-in-out infinite;
+}
+
+// ========== 动画 ==========
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30rpx); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(60rpx); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes metalSweep {
+  0% { left: -100%; }
+  50% { left: 100%; }
+  100% { left: 100%; }
+}
+
+@keyframes chromeShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes liquidFlow {
+  0% { transform: rotate(0deg) scale(1); }
+  33% { transform: rotate(120deg) scale(1.05); }
+  66% { transform: rotate(240deg) scale(0.95); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+@keyframes glow {
+  0%, 100% { box-shadow: 0 0 20rpx rgba(255, 255, 255, 0.08); }
+  50% { box-shadow: 0 0 40rpx rgba(255, 255, 255, 0.15); }
+}
+
+@keyframes countUp {
+  from { opacity: 0; transform: scale(0.8); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes mercuryPulse {
+  0%, 100% { box-shadow: 0 0 20rpx rgba(255, 255, 255, 0.06), inset 0 0 20rpx rgba(255, 255, 255, 0.03); }
+  50% { box-shadow: 0 0 40rpx rgba(255, 255, 255, 0.12), inset 0 0 30rpx rgba(255, 255, 255, 0.06); }
+}
+
+// ========== 动画工具类 ==========
+.animate-fade-in { animation: fadeIn 0.5s ease; }
+.animate-fade-in-up { animation: fadeInUp 0.6s ease; }
+.animate-slide-in-right { animation: slideInRight 0.5s ease; }
+.animate-pulse { animation: pulse 2s infinite; }
+.animate-glow { animation: glow 3s infinite; }
+.animate-count-up { animation: countUp 0.4s ease; }
+.animate-mercury { animation: mercuryPulse 3s ease-in-out infinite; }
+
+// 延迟动画
+.delay-1 { animation-delay: 0.1s; animation-fill-mode: both; }
+.delay-2 { animation-delay: 0.2s; animation-fill-mode: both; }
+.delay-3 { animation-delay: 0.3s; animation-fill-mode: both; }
+.delay-4 { animation-delay: 0.4s; animation-fill-mode: both; }
+.delay-5 { animation-delay: 0.5s; animation-fill-mode: both; }
+
+// ========== 分割线 ==========
+%divider {
+  height: 1rpx;
+  background: linear-gradient(90deg, transparent, var(--divider, rgba(255, 255, 255, 0.1)), transparent);
+}

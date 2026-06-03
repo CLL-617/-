@@ -1,0 +1,1573 @@
+{
+  "实训报告_前端工程师_用户界面与交互设计.docx": {
+    "paragraphs": 172,
+    "tables": 3,
+    "sections": [
+      {
+        "index": 3,
+        "style": "Normal",
+        "text": "《智能应用软件开发》课程"
+      },
+      {
+        "index": 5,
+        "style": "Normal",
+        "text": "基 于 Streamlit 的 实 训 作 品 开 发"
+      },
+      {
+        "index": 7,
+        "style": "Normal",
+        "text": "校园二手图书智能定价与交易匹配系统"
+      },
+      {
+        "index": 11,
+        "style": "Heading 1",
+        "text": "一、作品简介"
+      },
+      {
+        "index": 12,
+        "style": "Normal",
+        "text": "1.1 项目背景"
+      },
+      {
+        "index": 14,
+        "style": "Normal",
+        "text": "1.2 系统功能概述"
+      },
+      {
+        "index": 23,
+        "style": "Normal",
+        "text": "1.3 个人职责"
+      },
+      {
+        "index": 25,
+        "style": "Normal",
+        "text": "1.4 开发环境与技术栈"
+      },
+      {
+        "index": 27,
+        "style": "Heading 1",
+        "text": "二、技术方案"
+      },
+      {
+        "index": 28,
+        "style": "Normal",
+        "text": "2.1 系统总体架构"
+      },
+      {
+        "index": 55,
+        "style": "Normal",
+        "text": "2.2 核心功能模块设计与实现"
+      },
+      {
+        "index": 74,
+        "style": "Normal",
+        "text": "2.2.1 页面路由与状态管理"
+      },
+      {
+        "index": 94,
+        "style": "Normal",
+        "text": "2.2.2 物品卡片组件设计"
+      },
+      {
+        "index": 107,
+        "style": "Normal",
+        "text": "2.2.3 CSS主题设计"
+      },
+      {
+        "index": 125,
+        "style": "Normal",
+        "text": "2.2.4 数据可视化"
+      },
+      {
+        "index": 136,
+        "style": "Normal",
+        "text": "2.3 数据库/接口设计"
+      },
+      {
+        "index": 138,
+        "style": "Normal",
+        "text": "2.4 关键算法说明"
+      },
+      {
+        "index": 144,
+        "style": "Heading 1",
+        "text": "三、作品相关说明"
+      },
+      {
+        "index": 145,
+        "style": "Normal",
+        "text": "3.1 实现步骤"
+      },
+      {
+        "index": 154,
+        "style": "Normal",
+        "text": "3.2 实现效果与测试结果"
+      },
+      {
+        "index": 156,
+        "style": "Normal",
+        "text": "3.3 技术亮点"
+      },
+      {
+        "index": 162,
+        "style": "Heading 1",
+        "text": "四、总结与展望"
+      },
+      {
+        "index": 163,
+        "style": "Normal",
+        "text": "4.1 项目总结"
+      },
+      {
+        "index": 165,
+        "style": "Normal",
+        "text": "4.2 不足与展望"
+      }
+    ],
+    "styles_used": [
+      "Normal",
+      "List Bullet",
+      "Heading 1"
+    ],
+    "content_preview": [
+      {
+        "index": 3,
+        "style": "Normal",
+        "text": "《智能应用软件开发》课程",
+        "alignment": "CENTER (1)",
+        "runs": [
+          {
+            "text": "《智能应用软件开发》课程",
+            "bold": true,
+            "size": "228600",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "style": "Normal",
+        "text": "基 于 Streamlit 的 实 训 作 品 开 发",
+        "alignment": "CENTER (1)",
+        "runs": [
+          {
+            "text": "基 于 Streamlit 的 实 训 作 品 开 发",
+            "bold": true,
+            "size": "279400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "style": "Normal",
+        "text": "校园二手图书智能定价与交易匹配系统",
+        "alignment": "CENTER (1)",
+        "runs": [
+          {
+            "text": "校园二手图书智能定价与交易匹配系统",
+            "bold": true,
+            "size": "203200",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "style": "Heading 1",
+        "text": "一、作品简介",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "一、作品简介",
+            "bold": null,
+            "size": null,
+            "font_name": "黑体"
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "style": "Normal",
+        "text": "1.1 项目背景",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "1.1 项目背景",
+            "bold": true,
+            "size": "177800",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "style": "Normal",
+        "text": "随着高校学生群体的扩大，校园内二手物品的流通需求日益增长，尤其是二手图书的交易。然而，传统的校园二手交易方式存在信息不对称、定价不合理、匹配效率低等问题。本项目",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "随着高校学生群体的扩大，校园内二手物品的流通需求日益增长，尤其是二手图书的交易。然而，传统的校园二手",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "style": "Normal",
+        "text": "1.2 系统功能概述",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "1.2 系统功能概述",
+            "bold": true,
+            "size": "177800",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "style": "List Bullet",
+        "text": "用户注册与登录：PBKDF2-HMAC-SHA256加盐哈希存储",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "用户注册与登录：PBKDF2-HMAC-SHA256加盐哈希存储",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 16,
+        "style": "List Bullet",
+        "text": "物品发布与管理：随机森林模型自动生成智能建议价格",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "物品发布与管理：随机森林模型自动生成智能建议价格",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 17,
+        "style": "List Bullet",
+        "text": "物品浏览与搜索：多维度筛选+6种排序方式",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "物品浏览与搜索：多维度筛选+6种排序方式",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 18,
+        "style": "List Bullet",
+        "text": "求购意向发布：预算范围、类别、新旧程度、校区偏好",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "求购意向发布：预算范围、类别、新旧程度、校区偏好",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 19,
+        "style": "List Bullet",
+        "text": "智能匹配推荐：四维加权（品类30%、价格30%、新旧20%、校区20%）",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "智能匹配推荐：四维加权（品类30%、价格30%、新旧20%、校区20%）",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      }
+    ]
+  },
+  "实训报告_后端工程师_服务端逻辑与数据存储.docx": {
+    "paragraphs": 173,
+    "tables": 3,
+    "sections": [
+      {
+        "index": 4,
+        "style": "Normal",
+        "text": "人工智能应用综合实践作品报告"
+      },
+      {
+        "index": 5,
+        "style": "Normal",
+        "text": "作品题目：校园二手图书智能定价与交易匹配系统"
+      },
+      {
+        "index": 9,
+        "style": "Normal",
+        "text": "小组名称：小组"
+      },
+      {
+        "index": 10,
+        "style": "Normal",
+        "text": "小组成员：李靖（前端）、陈磊磊（后端）、范传勋（数据）、王晶晶，夏俊才（算法）"
+      },
+      {
+        "index": 11,
+        "style": "Normal",
+        "text": "完成时间：2026 年 5 月 19 日"
+      },
+      {
+        "index": 13,
+        "style": "Heading 1",
+        "text": "一、作品简介"
+      },
+      {
+        "index": 14,
+        "style": "Normal",
+        "text": "1.1 项目背景"
+      },
+      {
+        "index": 16,
+        "style": "Normal",
+        "text": "1.2 系统功能概述"
+      },
+      {
+        "index": 25,
+        "style": "Normal",
+        "text": "1.3 个人职责"
+      },
+      {
+        "index": 27,
+        "style": "Normal",
+        "text": "1.4 开发环境与技术栈"
+      },
+      {
+        "index": 29,
+        "style": "Normal",
+        "text": "2.1 系统总体架构"
+      },
+      {
+        "index": 56,
+        "style": "Normal",
+        "text": "2.2 核心功能模块设计与实现"
+      },
+      {
+        "index": 79,
+        "style": "Normal",
+        "text": "2.2.1 数据库连接管理"
+      },
+      {
+        "index": 93,
+        "style": "Normal",
+        "text": "2.2.2 用户认证与密码安全"
+      },
+      {
+        "index": 110,
+        "style": "Normal",
+        "text": "2.2.3 物品搜索接口"
+      },
+      {
+        "index": 124,
+        "style": "Normal",
+        "text": "2.3 数据库/接口设计"
+      },
+      {
+        "index": 126,
+        "style": "Normal",
+        "text": "2.4 关键算法说明"
+      },
+      {
+        "index": 132,
+        "style": "Normal",
+        "text": "2.5 用户认证"
+      },
+      {
+        "index": 140,
+        "style": "Normal",
+        "text": "2.6数据导入与看板"
+      },
+      {
+        "index": 143,
+        "style": "Heading 1",
+        "text": "三、作品相关说明"
+      },
+      {
+        "index": 144,
+        "style": "Normal",
+        "text": "3.1 实现步骤"
+      },
+      {
+        "index": 153,
+        "style": "Normal",
+        "text": "3.2 实现效果与测试结果"
+      },
+      {
+        "index": 155,
+        "style": "Normal",
+        "text": "3.3 技术亮点"
+      },
+      {
+        "index": 161,
+        "style": "Heading 1",
+        "text": "四、总结与展望"
+      },
+      {
+        "index": 162,
+        "style": "Normal",
+        "text": "4.1 项目总结"
+      },
+      {
+        "index": 164,
+        "style": "Normal",
+        "text": "4.2 不足与展望"
+      },
+      {
+        "index": 170,
+        "style": "Heading 1",
+        "text": "参考文献"
+      },
+      {
+        "index": 171,
+        "style": "Heading 1",
+        "text": "[1]马源堃.探究二手交易平台商品页面展示信息对消费者购买意愿的影响[D].上海财经大学,2024.DOI:10.27296/d.cnki.gshcu.2024"
+      }
+    ],
+    "styles_used": [
+      "Normal",
+      "List Bullet",
+      "Heading 1"
+    ],
+    "content_preview": [
+      {
+        "index": 4,
+        "style": "Normal",
+        "text": "人工智能应用综合实践作品报告",
+        "alignment": "CENTER (1)",
+        "runs": [
+          {
+            "text": "人工智能应用综合实践作品报告",
+            "bold": true,
+            "size": "228600",
+            "font_name": "DengXian-Bold"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "style": "Normal",
+        "text": "作品题目：校园二手图书智能定价与交易匹配系统",
+        "alignment": "CENTER (1)",
+        "runs": [
+          {
+            "text": "作品题目：",
+            "bold": true,
+            "size": "228600",
+            "font_name": "DengXian-Bold"
+          },
+          {
+            "text": "校园二手图书智能定价与交易匹配系统",
+            "bold": true,
+            "size": "228600",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 9,
+        "style": "Normal",
+        "text": "小组名称：小组",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "小组名称",
+            "bold": false,
+            "size": "203200",
+            "font_name": "DengXian-Bold"
+          },
+          {
+            "text": "：",
+            "bold": false,
+            "size": "203200",
+            "font_name": "等线"
+          },
+          {
+            "text": "小组 ",
+            "bold": false,
+            "size": "203200",
+            "font_name": "等线"
+          }
+        ]
+      },
+      {
+        "index": 10,
+        "style": "Normal",
+        "text": "小组成员：李靖（前端）、陈磊磊（后端）、范传勋（数据）、王晶晶，夏俊才（算法）",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "小组成员",
+            "bold": false,
+            "size": "203200",
+            "font_name": "DengXian-Bold"
+          },
+          {
+            "text": "：",
+            "bold": false,
+            "size": "203200",
+            "font_name": "等线"
+          },
+          {
+            "text": "李靖",
+            "bold": false,
+            "size": "203200",
+            "font_name": "等线"
+          },
+          {
+            "text": "（前端）、",
+            "bold": false,
+            "size": "203200",
+            "font_name": "等线"
+          },
+          {
+            "text": "陈磊磊",
+            "bold": false,
+            "size": "203200",
+            "font_name": "等线"
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "style": "Normal",
+        "text": "完成时间：2026 年 5 月 19 日",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "完成时间",
+            "bold": false,
+            "size": "203200",
+            "font_name": "DengXian-Bold"
+          },
+          {
+            "text": "：",
+            "bold": false,
+            "size": "203200",
+            "font_name": "等线"
+          },
+          {
+            "text": "2026",
+            "bold": false,
+            "size": "203200",
+            "font_name": "等线"
+          },
+          {
+            "text": " ",
+            "bold": false,
+            "size": "203200",
+            "font_name": "ArialMT"
+          },
+          {
+            "text": "年 ",
+            "bold": false,
+            "size": "203200",
+            "font_name": "等线"
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "style": "Heading 1",
+        "text": "一、作品简介",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "一、作品简介",
+            "bold": null,
+            "size": null,
+            "font_name": "黑体"
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "style": "Normal",
+        "text": "1.1 项目背景",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "1.1 项目背景",
+            "bold": true,
+            "size": "177800",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "style": "Normal",
+        "text": "随着高校学生群体的扩大，校园内二手物品的流通需求日益增长，尤其是二手图书的交易。然而，传统的校园二手交易方式存在信息不对称、定价不合理、匹配效率低等问题。本项目",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "随着高校学生群体的扩大，校园内二手物品的流通需求日益增长，尤其是二手图书的交易。然而，传统的校园二手",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 16,
+        "style": "Normal",
+        "text": "1.2 系统功能概述",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "1.2 系统功能概述",
+            "bold": true,
+            "size": "177800",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 17,
+        "style": "List Bullet",
+        "text": "用户注册与登录：PBKDF2-HMAC-SHA256加盐哈希存储",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "用户注册与登录：PBKDF2-HMAC-SHA256加盐哈希存储",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 18,
+        "style": "List Bullet",
+        "text": "物品发布与管理：随机森林模型自动生成智能建议价格",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "物品发布与管理：随机森林模型自动生成智能建议价格",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 19,
+        "style": "List Bullet",
+        "text": "物品浏览与搜索：多维度筛选+6种排序方式",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "物品浏览与搜索：多维度筛选+6种排序方式",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      }
+    ]
+  },
+  "实训报告_数据工程师_数据处理与特征工程.docx": {
+    "paragraphs": 155,
+    "tables": 3,
+    "sections": [
+      {
+        "index": 3,
+        "style": "Normal",
+        "text": "《智能应用软件开发》课程"
+      },
+      {
+        "index": 5,
+        "style": "Normal",
+        "text": "基 于 Streamlit 的 实 训 作 品 开 发"
+      },
+      {
+        "index": 7,
+        "style": "Normal",
+        "text": "校园二手图书智能定价与交易匹配系统"
+      },
+      {
+        "index": 11,
+        "style": "Heading 1",
+        "text": "一、作品简介"
+      },
+      {
+        "index": 12,
+        "style": "Normal",
+        "text": "1.1 项目背景"
+      },
+      {
+        "index": 14,
+        "style": "Normal",
+        "text": "1.2 系统功能概述"
+      },
+      {
+        "index": 23,
+        "style": "Normal",
+        "text": "1.3 个人职责"
+      },
+      {
+        "index": 25,
+        "style": "Normal",
+        "text": "1.4 开发环境与技术栈"
+      },
+      {
+        "index": 27,
+        "style": "Heading 1",
+        "text": "二、技术方案"
+      },
+      {
+        "index": 28,
+        "style": "Normal",
+        "text": "2.1 系统总体架构"
+      },
+      {
+        "index": 55,
+        "style": "Normal",
+        "text": "2.2 核心功能模块设计与实现"
+      },
+      {
+        "index": 86,
+        "style": "Normal",
+        "text": "2.2.1 数据清洗实现"
+      },
+      {
+        "index": 104,
+        "style": "Normal",
+        "text": "2.2.2 特征工程实现"
+      },
+      {
+        "index": 117,
+        "style": "Normal",
+        "text": "2.3 数据库/接口设计"
+      },
+      {
+        "index": 119,
+        "style": "Normal",
+        "text": "2.4 关键算法说明"
+      },
+      {
+        "index": 127,
+        "style": "Heading 1",
+        "text": "三、作品相关说明"
+      },
+      {
+        "index": 128,
+        "style": "Normal",
+        "text": "3.1 实现步骤"
+      },
+      {
+        "index": 137,
+        "style": "Normal",
+        "text": "3.2 实现效果与测试结果"
+      },
+      {
+        "index": 139,
+        "style": "Normal",
+        "text": "3.3 技术亮点"
+      },
+      {
+        "index": 145,
+        "style": "Heading 1",
+        "text": "四、总结与展望"
+      },
+      {
+        "index": 146,
+        "style": "Normal",
+        "text": "4.1 项目总结"
+      },
+      {
+        "index": 148,
+        "style": "Normal",
+        "text": "4.2 不足与展望"
+      }
+    ],
+    "styles_used": [
+      "Normal",
+      "List Bullet",
+      "Heading 1"
+    ],
+    "content_preview": [
+      {
+        "index": 3,
+        "style": "Normal",
+        "text": "《智能应用软件开发》课程",
+        "alignment": "CENTER (1)",
+        "runs": [
+          {
+            "text": "《智能应用软件开发》课程",
+            "bold": true,
+            "size": "228600",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "style": "Normal",
+        "text": "基 于 Streamlit 的 实 训 作 品 开 发",
+        "alignment": "CENTER (1)",
+        "runs": [
+          {
+            "text": "基 于 Streamlit 的 实 训 作 品 开 发",
+            "bold": true,
+            "size": "279400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "style": "Normal",
+        "text": "校园二手图书智能定价与交易匹配系统",
+        "alignment": "CENTER (1)",
+        "runs": [
+          {
+            "text": "校园二手图书智能定价与交易匹配系统",
+            "bold": true,
+            "size": "203200",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "style": "Heading 1",
+        "text": "一、作品简介",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "一、作品简介",
+            "bold": null,
+            "size": null,
+            "font_name": "黑体"
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "style": "Normal",
+        "text": "1.1 项目背景",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "1.1 项目背景",
+            "bold": true,
+            "size": "177800",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "style": "Normal",
+        "text": "随着高校学生群体的扩大，校园内二手物品的流通需求日益增长，尤其是二手图书的交易。然而，传统的校园二手交易方式存在信息不对称、定价不合理、匹配效率低等问题。本项目",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "随着高校学生群体的扩大，校园内二手物品的流通需求日益增长，尤其是二手图书的交易。然而，传统的校园二手",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "style": "Normal",
+        "text": "1.2 系统功能概述",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "1.2 系统功能概述",
+            "bold": true,
+            "size": "177800",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "style": "List Bullet",
+        "text": "用户注册与登录：PBKDF2-HMAC-SHA256加盐哈希存储",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "用户注册与登录：PBKDF2-HMAC-SHA256加盐哈希存储",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 16,
+        "style": "List Bullet",
+        "text": "物品发布与管理：随机森林模型自动生成智能建议价格",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "物品发布与管理：随机森林模型自动生成智能建议价格",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 17,
+        "style": "List Bullet",
+        "text": "物品浏览与搜索：多维度筛选+6种排序方式",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "物品浏览与搜索：多维度筛选+6种排序方式",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 18,
+        "style": "List Bullet",
+        "text": "求购意向发布：预算范围、类别、新旧程度、校区偏好",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "求购意向发布：预算范围、类别、新旧程度、校区偏好",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 19,
+        "style": "List Bullet",
+        "text": "智能匹配推荐：四维加权（品类30%、价格30%、新旧20%、校区20%）",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "智能匹配推荐：四维加权（品类30%、价格30%、新旧20%、校区20%）",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      }
+    ]
+  },
+  "实训报告_算法工程师_匹配推荐算法研发.docx": {
+    "paragraphs": 182,
+    "tables": 3,
+    "sections": [
+      {
+        "index": 3,
+        "style": "Normal",
+        "text": "《智能应用软件开发》课程"
+      },
+      {
+        "index": 5,
+        "style": "Normal",
+        "text": "基 于 Streamlit 的 实 训 作 品 开 发"
+      },
+      {
+        "index": 7,
+        "style": "Normal",
+        "text": "校园二手图书智能定价与交易匹配系统"
+      },
+      {
+        "index": 11,
+        "style": "Heading 1",
+        "text": "一、作品简介"
+      },
+      {
+        "index": 12,
+        "style": "Normal",
+        "text": "1.1 项目背景"
+      },
+      {
+        "index": 14,
+        "style": "Normal",
+        "text": "1.2 系统功能概述"
+      },
+      {
+        "index": 23,
+        "style": "Normal",
+        "text": "1.3 个人职责"
+      },
+      {
+        "index": 25,
+        "style": "Normal",
+        "text": "1.4 开发环境与技术栈"
+      },
+      {
+        "index": 27,
+        "style": "Heading 1",
+        "text": "二、技术方案"
+      },
+      {
+        "index": 28,
+        "style": "Normal",
+        "text": "2.1 系统总体架构"
+      },
+      {
+        "index": 55,
+        "style": "Normal",
+        "text": "2.2 核心功能模块设计与实现"
+      },
+      {
+        "index": 88,
+        "style": "Normal",
+        "text": "2.2.1 四维评分函数"
+      },
+      {
+        "index": 113,
+        "style": "Normal",
+        "text": "2.2.2 校区邻接评分"
+      },
+      {
+        "index": 129,
+        "style": "Normal",
+        "text": "2.2.3 双向推荐机制"
+      },
+      {
+        "index": 142,
+        "style": "Normal",
+        "text": "2.3 数据库/接口设计"
+      },
+      {
+        "index": 144,
+        "style": "Normal",
+        "text": "2.4 关键算法说明"
+      },
+      {
+        "index": 153,
+        "style": "Heading 1",
+        "text": "三、作品相关说明"
+      },
+      {
+        "index": 154,
+        "style": "Normal",
+        "text": "3.1 实现步骤"
+      },
+      {
+        "index": 163,
+        "style": "Normal",
+        "text": "3.2 实现效果与测试结果"
+      },
+      {
+        "index": 165,
+        "style": "Normal",
+        "text": "3.3 技术亮点"
+      },
+      {
+        "index": 172,
+        "style": "Heading 1",
+        "text": "四、总结与展望"
+      },
+      {
+        "index": 173,
+        "style": "Normal",
+        "text": "4.1 项目总结"
+      },
+      {
+        "index": 175,
+        "style": "Normal",
+        "text": "4.2 不足与展望"
+      }
+    ],
+    "styles_used": [
+      "Normal",
+      "List Bullet",
+      "Heading 1"
+    ],
+    "content_preview": [
+      {
+        "index": 3,
+        "style": "Normal",
+        "text": "《智能应用软件开发》课程",
+        "alignment": "CENTER (1)",
+        "runs": [
+          {
+            "text": "《智能应用软件开发》课程",
+            "bold": true,
+            "size": "228600",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "style": "Normal",
+        "text": "基 于 Streamlit 的 实 训 作 品 开 发",
+        "alignment": "CENTER (1)",
+        "runs": [
+          {
+            "text": "基 于 Streamlit 的 实 训 作 品 开 发",
+            "bold": true,
+            "size": "279400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "style": "Normal",
+        "text": "校园二手图书智能定价与交易匹配系统",
+        "alignment": "CENTER (1)",
+        "runs": [
+          {
+            "text": "校园二手图书智能定价与交易匹配系统",
+            "bold": true,
+            "size": "203200",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "style": "Heading 1",
+        "text": "一、作品简介",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "一、作品简介",
+            "bold": null,
+            "size": null,
+            "font_name": "黑体"
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "style": "Normal",
+        "text": "1.1 项目背景",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "1.1 项目背景",
+            "bold": true,
+            "size": "177800",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "style": "Normal",
+        "text": "随着高校学生群体的扩大，校园内二手物品的流通需求日益增长，尤其是二手图书的交易。然而，传统的校园二手交易方式存在信息不对称、定价不合理、匹配效率低等问题。本项目",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "随着高校学生群体的扩大，校园内二手物品的流通需求日益增长，尤其是二手图书的交易。然而，传统的校园二手",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "style": "Normal",
+        "text": "1.2 系统功能概述",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "1.2 系统功能概述",
+            "bold": true,
+            "size": "177800",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "style": "List Bullet",
+        "text": "用户注册与登录：PBKDF2-HMAC-SHA256加盐哈希存储",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "用户注册与登录：PBKDF2-HMAC-SHA256加盐哈希存储",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 16,
+        "style": "List Bullet",
+        "text": "物品发布与管理：随机森林模型自动生成智能建议价格",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "物品发布与管理：随机森林模型自动生成智能建议价格",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 17,
+        "style": "List Bullet",
+        "text": "物品浏览与搜索：多维度筛选+6种排序方式",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "物品浏览与搜索：多维度筛选+6种排序方式",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 18,
+        "style": "List Bullet",
+        "text": "求购意向发布：预算范围、类别、新旧程度、校区偏好",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "求购意向发布：预算范围、类别、新旧程度、校区偏好",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 19,
+        "style": "List Bullet",
+        "text": "智能匹配推荐：四维加权（品类30%、价格30%、新旧20%、校区20%）",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "智能匹配推荐：四维加权（品类30%、价格30%、新旧20%、校区20%）",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      }
+    ]
+  },
+  "实训报告_算法工程师_智能定价模型研发.docx": {
+    "paragraphs": 160,
+    "tables": 3,
+    "sections": [
+      {
+        "index": 3,
+        "style": "Normal",
+        "text": "《智能应用软件开发》课程"
+      },
+      {
+        "index": 5,
+        "style": "Normal",
+        "text": "基 于 Streamlit 的 实 训 作 品 开 发"
+      },
+      {
+        "index": 7,
+        "style": "Normal",
+        "text": "校园二手图书智能定价与交易匹配系统"
+      },
+      {
+        "index": 11,
+        "style": "Heading 1",
+        "text": "一、作品简介"
+      },
+      {
+        "index": 12,
+        "style": "Normal",
+        "text": "1.1 项目背景"
+      },
+      {
+        "index": 14,
+        "style": "Normal",
+        "text": "1.2 系统功能概述"
+      },
+      {
+        "index": 23,
+        "style": "Normal",
+        "text": "1.3 个人职责"
+      },
+      {
+        "index": 25,
+        "style": "Normal",
+        "text": "1.4 开发环境与技术栈"
+      },
+      {
+        "index": 27,
+        "style": "Heading 1",
+        "text": "二、技术方案"
+      },
+      {
+        "index": 28,
+        "style": "Normal",
+        "text": "2.1 系统总体架构"
+      },
+      {
+        "index": 55,
+        "style": "Normal",
+        "text": "2.2 核心功能模块设计与实现"
+      },
+      {
+        "index": 79,
+        "style": "Normal",
+        "text": "2.2.1 Pipeline构建"
+      },
+      {
+        "index": 95,
+        "style": "Normal",
+        "text": "2.2.2 模型训练与评估"
+      },
+      {
+        "index": 112,
+        "style": "Normal",
+        "text": "2.2.3 降级定价策略"
+      },
+      {
+        "index": 121,
+        "style": "Normal",
+        "text": "2.3 数据库/接口设计"
+      },
+      {
+        "index": 123,
+        "style": "Normal",
+        "text": "2.4 关键算法说明"
+      },
+      {
+        "index": 131,
+        "style": "Heading 1",
+        "text": "三、作品相关说明"
+      },
+      {
+        "index": 132,
+        "style": "Normal",
+        "text": "3.1 实现步骤"
+      },
+      {
+        "index": 141,
+        "style": "Normal",
+        "text": "3.2 实现效果与测试结果"
+      },
+      {
+        "index": 143,
+        "style": "Normal",
+        "text": "3.3 技术亮点"
+      },
+      {
+        "index": 150,
+        "style": "Heading 1",
+        "text": "四、总结与展望"
+      },
+      {
+        "index": 151,
+        "style": "Normal",
+        "text": "4.1 项目总结"
+      },
+      {
+        "index": 153,
+        "style": "Normal",
+        "text": "4.2 不足与展望"
+      }
+    ],
+    "styles_used": [
+      "Normal",
+      "List Bullet",
+      "Heading 1"
+    ],
+    "content_preview": [
+      {
+        "index": 3,
+        "style": "Normal",
+        "text": "《智能应用软件开发》课程",
+        "alignment": "CENTER (1)",
+        "runs": [
+          {
+            "text": "《智能应用软件开发》课程",
+            "bold": true,
+            "size": "228600",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 5,
+        "style": "Normal",
+        "text": "基 于 Streamlit 的 实 训 作 品 开 发",
+        "alignment": "CENTER (1)",
+        "runs": [
+          {
+            "text": "基 于 Streamlit 的 实 训 作 品 开 发",
+            "bold": true,
+            "size": "279400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 7,
+        "style": "Normal",
+        "text": "校园二手图书智能定价与交易匹配系统",
+        "alignment": "CENTER (1)",
+        "runs": [
+          {
+            "text": "校园二手图书智能定价与交易匹配系统",
+            "bold": true,
+            "size": "203200",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 11,
+        "style": "Heading 1",
+        "text": "一、作品简介",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "一、作品简介",
+            "bold": null,
+            "size": null,
+            "font_name": "黑体"
+          }
+        ]
+      },
+      {
+        "index": 12,
+        "style": "Normal",
+        "text": "1.1 项目背景",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "1.1 项目背景",
+            "bold": true,
+            "size": "177800",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 13,
+        "style": "Normal",
+        "text": "随着高校学生群体的扩大，校园内二手物品的流通需求日益增长，尤其是二手图书的交易。然而，传统的校园二手交易方式存在信息不对称、定价不合理、匹配效率低等问题。本项目",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "随着高校学生群体的扩大，校园内二手物品的流通需求日益增长，尤其是二手图书的交易。然而，传统的校园二手",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 14,
+        "style": "Normal",
+        "text": "1.2 系统功能概述",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "1.2 系统功能概述",
+            "bold": true,
+            "size": "177800",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 15,
+        "style": "List Bullet",
+        "text": "用户注册与登录：PBKDF2-HMAC-SHA256加盐哈希存储",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "用户注册与登录：PBKDF2-HMAC-SHA256加盐哈希存储",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 16,
+        "style": "List Bullet",
+        "text": "物品发布与管理：随机森林模型自动生成智能建议价格",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "物品发布与管理：随机森林模型自动生成智能建议价格",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 17,
+        "style": "List Bullet",
+        "text": "物品浏览与搜索：多维度筛选+6种排序方式",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "物品浏览与搜索：多维度筛选+6种排序方式",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 18,
+        "style": "List Bullet",
+        "text": "求购意向发布：预算范围、类别、新旧程度、校区偏好",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "求购意向发布：预算范围、类别、新旧程度、校区偏好",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      },
+      {
+        "index": 19,
+        "style": "List Bullet",
+        "text": "智能匹配推荐：四维加权（品类30%、价格30%、新旧20%、校区20%）",
+        "alignment": "None",
+        "runs": [
+          {
+            "text": "智能匹配推荐：四维加权（品类30%、价格30%、新旧20%、校区20%）",
+            "bold": false,
+            "size": "152400",
+            "font_name": "宋体"
+          }
+        ]
+      }
+    ]
+  }
+}

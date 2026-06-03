@@ -8,10 +8,10 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-import database
-import matching
-import models
-from utils import (
+import backend.database as database
+import backend.matching as matching
+import backend.models as models
+from backend.utils import (
     CAMPUSES,
     CATEGORIES,
     COLLEGES,
@@ -193,14 +193,8 @@ def rerun() -> None:
 @st.cache_resource(show_spinner=False)
 def ensure_system_ready() -> dict[str, Any]:
     database.init_db()
-    # 如果数据库为空，尝试从 shixun 数据导入
-    if database.table_count("users") < 10:
-        try:
-            import load_shixun_data
-            load_shixun_data.build_database(sample_size=2000)
-        except Exception:
-            import generate_mock_data
-            generate_mock_data.generate_all()
+    from backend.data_loader import load_data
+    load_data(sample_size=2000)
     return models.ensure_model()
 
 

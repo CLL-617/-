@@ -1,9 +1,12 @@
 import axios from 'axios'
 import { ElMessage } from 'element-plus'
 import router from '../router'
+import { API_BASE_URL } from './config'
 
+// 开发环境用 vite proxy，生产环境直接请求后端
+const isDev = import.meta.env.DEV
 const request = axios.create({
-    baseURL: '/api',
+    baseURL: isDev ? '/api' : API_BASE_URL + '/api',
     timeout: 10000
 })
 

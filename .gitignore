@@ -11,3 +11,6 @@ roles_data.json
 dist/
 build/
 .env
+node_modules/
+data.json
+uploads/

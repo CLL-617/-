@@ -1,0 +1,74 @@
+{
+  "pages": [
+    {"path": "pages/training/index", "style": {"navigationStyle": "custom"}},
+    {"path": "pages/checkin/index", "style": {"navigationStyle": "custom"}},
+    {"path": "pages/diet/index", "style": {"navigationStyle": "custom"}},
+    {"path": "pages/mine/index", "style": {"navigationStyle": "custom"}},
+    {"path": "pages/index/index", "style": {"navigationStyle": "custom"}},
+    {"path": "pages/index/checkin", "style": {"navigationBarTitleText": "打卡"}},
+    {"path": "pages/training/detail", "style": {"navigationBarTitleText": "训练详情"}},
+    {"path": "pages/training/workout", "style": {"navigationBarTitleText": "训练中"}},
+    {"path": "pages/training/log", "style": {"navigationBarTitleText": "运动记录"}},
+    {"path": "pages/training/stats", "style": {"navigationBarTitleText": "训练统计"}},
+    {"path": "pages/ai/index", "style": {"navigationBarTitleText": "AI 教练", "navigationStyle": "custom"}},
+    {"path": "pages/ai/chat", "style": {"navigationBarTitleText": "AI 对话", "navigationStyle": "custom"}},
+    {"path": "pages/ai/report", "style": {"navigationBarTitleText": "数据分析", "navigationStyle": "custom"}},
+    {"path": "pages/ai/diet-advice", "style": {"navigationBarTitleText": "饮食建议", "navigationStyle": "custom"}},
+    {"path": "pages/ai/training-plan", "style": {"navigationBarTitleText": "训练计划", "navigationStyle": "custom"}},
+    {"path": "pages/diet/add", "style": {"navigationBarTitleText": "添加食物"}},
+    {"path": "pages/diet/water", "style": {"navigationBarTitleText": "饮水记录"}},
+    {"path": "pages/diet/calories", "style": {"navigationBarTitleText": "食物热量"}},
+    {"path": "pages/diet/plan", "style": {"navigationBarTitleText": "饮食计划"}},
+    {"path": "pages/diet/compare", "style": {"navigationBarTitleText": "食物对比"}},
+    {"path": "pages/mine/profile", "style": {"navigationBarTitleText": "编辑资料"}},
+    {"path": "pages/mine/history", "style": {"navigationBarTitleText": "历史记录"}},
+    {"path": "pages/mine/body-stats", "style": {"navigationBarTitleText": "身体数据"}},
+    {"path": "pages/mine/health-report", "style": {"navigationBarTitleText": "健康报告"}},
+    {"path": "pages/mine/body-fat", "style": {"navigationBarTitleText": "体脂率"}},
+    {"path": "pages/mine/sleep", "style": {"navigationBarTitleText": "睡眠记录"}},
+    {"path": "pages/mine/progress-photos", "style": {"navigationBarTitleText": "进度照片"}},
+    {"path": "pages/mine/theme", "style": {"navigationBarTitleText": "主题设置"}},
+    {"path": "pages/mine/leaderboard", "style": {"navigationBarTitleText": "运动排行榜"}},
+    {"path": "pages/login/index", "style": {"navigationStyle": "custom"}}
+  ],
+  "tabBar": {
+    "color": "rgba(255, 255, 255, 0.65)",
+    "selectedColor": "#B388FF",
+    "backgroundColor": "#111320",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/training/index",
+        "text": "训练",
+        "iconPath": "static/tabbar/training.png",
+        "selectedIconPath": "static/tabbar/training-active.png"
+      },
+      {
+        "pagePath": "pages/checkin/index",
+        "text": "打卡",
+        "iconPath": "static/tabbar/checkin.png",
+        "selectedIconPath": "static/tabbar/checkin-active.png"
+      },
+      {
+        "pagePath": "pages/diet/index",
+        "text": "饮食",
+        "iconPath": "static/tabbar/diet.png",
+        "selectedIconPath": "static/tabbar/diet-active.png"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的",
+        "iconPath": "static/tabbar/mine.png",
+        "selectedIconPath": "static/tabbar/mine-active.png"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "AI健身减脂助手",
+    "navigationBarBackgroundColor": "#0A0C14",
+    "backgroundColor": "#0A0C14",
+    "backgroundColorTop": "#0A0C14",
+    "backgroundColorBottom": "#0A0C14"
+  }
+}
